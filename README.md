@@ -87,14 +87,14 @@ The project explores the following classification algorithms:
 Evaluation Metrics
 
 The models are evaluated using:
-
+```
 Metric| Description
 Accuracy| Overall percentage of correct predictions
 Precision| Percentage of predicted approvals that are actually approved
 Recall| Percentage of actual approvals correctly identified
 F1-Score| Harmonic mean of precision and recall
 Confusion Matrix| Shows correct and incorrect predictions for each class
-
+```
 Model Selection: Random Forest was identified as the preferred model based on precision in the notebook's initial model comparison. Additional model results, including LightGBM, are also explored.
 
 Final performance should be verified by running the complete notebook.
