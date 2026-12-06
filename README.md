@@ -113,7 +113,7 @@ Technologies Used
 - Pickle
 
 Repository Structure
-
+```
 Loan-Approval-Prediction/
 │
 ├── LoanApproverNoteBook.ipynb
@@ -124,21 +124,21 @@ Loan-Approval-Prediction/
 ├── scaler.pkl
 ├── onehot_encoder.pkl
 └── feature_columns.pkl
-
+```
 Note: The ".pkl" files are generated when the final notebook cell is executed. They may not be available in a fresh repository clone.
 
 Dataset
 
 The project uses a dataset named:
-
+```
 "loan_approval_data.csv"
-
+```
 The notebook currently reads the dataset from Google Drive:
-
+```
 df = pd.read_csv(
     "/content/drive/MyDrive/My Work/loan_approval_data.csv"
 )
-
+```
 Update the file path according to your local environment.
 
 Note: The dataset is not included in this repository.
@@ -146,17 +146,17 @@ Note: The dataset is not included in this repository.
 Installation
 
 Clone the repository:
-
+```
 git clone https://github.com/aasifkhancse/Loan_Approval.git
-
+```
 Navigate to the project directory:
 
 cd Loan_Approval
 
 Install the required dependencies:
-
+```
 pip install pandas numpy matplotlib seaborn scikit-learn xgboost lightgbm
-
+```
 How to Run
 
 1. Clone or download the repository.
@@ -172,7 +172,7 @@ Model Artifacts
 
 The notebook saves the following files:
 
-File| Purpose
+File | Purpose
 "loan_approval_model.pkl"| Trained Random Forest model
 "scaler.pkl"| Fitted StandardScaler
 "onehot_encoder.pkl"| Fitted OneHotEncoder
@@ -204,4 +204,4 @@ This project is licensed under the MIT License.
 
 Author
 
-Aasif Khan 
+Aasif Khan
