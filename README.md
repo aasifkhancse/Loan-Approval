@@ -158,7 +158,7 @@ Install the required dependencies:
 pip install pandas numpy matplotlib seaborn scikit-learn xgboost lightgbm
 ```
 How to Run
-
+```
 1. Clone or download the repository.
 2. Install the required Python libraries.
 3. Download or provide the loan approval dataset.
@@ -167,17 +167,17 @@ How to Run
 6. Execute all cells sequentially.
 7. Review the model evaluation results.
 8. Execute the final cell to generate and save the model artifacts.
-
+```
 Model Artifacts
 
 The notebook saves the following files:
-
+```
 File | Purpose
 "loan_approval_model.pkl"| Trained Random Forest model
 "scaler.pkl"| Fitted StandardScaler
 "onehot_encoder.pkl"| Fitted OneHotEncoder
 "feature_columns.pkl"| Feature names and training order
-
+```
 These artifacts can be used to prepare applicant data and generate predictions, provided inference follows the same preprocessing and feature order used during training.
 
 Limitations and Future Improvements
